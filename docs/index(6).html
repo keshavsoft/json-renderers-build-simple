@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documentation and live example for json-renderers-build-simple.">
+  <title>json-renderers-build-simple | KeshavSoft</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    :root { color-scheme: light; }
+    body { background: #f5f7fb; color: #182230; }
+    .hero { background: linear-gradient(135deg, #111827, #263b62); color: white; }
+    .hero .muted { color: #cbd5e1; }
+    .eyebrow { letter-spacing: .12em; text-transform: uppercase; font-size: .72rem; font-weight: 700; }
+    .panel { border: 1px solid #e5eaf1; border-radius: 1rem; background: white; }
+    pre { background: #111827; color: #e5edf8; padding: 1rem; border-radius: .75rem; overflow: auto; }
+    code { color: #b42318; }
+    pre code { color: inherit; }
+    .status-dot { display:inline-block; width:.55rem; height:.55rem; border-radius:50%; background:#16a34a; margin-right:.4rem; }
+  </style>
+</head>
+<body>
+  <header class="hero py-5">
+    <div class="container py-lg-4">
+      <div class="eyebrow text-info mb-3">KeshavSoft · JSON Renderers</div>
+      <h1 class="display-5 fw-bold">json-renderers-build-simple</h1>
+      <p class="lead muted col-lg-8 mb-4">A focused declarative renderer for building option elements from JSON data and inserting them into an existing select element.</p>
+      <div class="d-flex flex-wrap gap-2">
+        <a class="btn btn-light" href="https://github.com/keshavsoft/json-renderers-build-simple">View on GitHub</a>
+        <a class="btn btn-outline-light" href="https://www.npmjs.com/package/json-renderers-build-simple">npm package</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container py-5">
+    <div class="row g-4">
+      <section class="col-lg-7">
+        <div class="panel p-4 h-100">
+          <div class="eyebrow text-primary mb-2">Live demo</div>
+          <h2 class="h4 fw-bold">Generate select options</h2>
+          <p class="text-secondary">The select element is authored in HTML. The renderer generates only its option children.</p>
+          <label for="itemSelect" class="form-label fw-semibold">Choose an item</label>
+          <select id="itemSelect" class="form-select">
+            <option value="">Loading options…</option>
+          </select>
+          <div id="demoStatus" class="small text-secondary mt-3" aria-live="polite">Initializing renderer…</div>
+          <hr class="my-4">
+          <div class="small text-secondary"><span class="status-dot"></span>Current v2 renderer: <strong>selectOptionsOnly</strong></div>
+        </div>
+      </section>
+
+      <section class="col-lg-5">
+        <div class="panel p-4 h-100">
+          <div class="eyebrow text-primary mb-2">Current implementation</div>
+          <h2 class="h4 fw-bold">What it does</h2>
+          <ul class="mb-0">
+            <li>Accepts an array of option values.</li>
+            <li>Creates one <code>&lt;option&gt;</code> for each value.</li>
+            <li>Uses the same value for option text and value.</li>
+            <li>Inserts the generated nodes into an existing target element.</li>
+          </ul>
+          <div class="alert alert-warning mt-4 mb-0">
+            <strong>Scope:</strong> the current v2 API does not create the surrounding <code>&lt;select&gt;</code> element. A separate complete-select renderer is not implemented in this version.
+          </div>
+        </div>
+      </section>
+
+      <section class="col-12">
+        <div class="panel p-4">
+          <div class="eyebrow text-primary mb-2">Usage</div>
+          <h2 class="h4 fw-bold">A small integration</h2>
+          <p class="text-secondary">Install the package in an application:</p>
+          <pre><code>npm install json-renderers-build-simple</code></pre>
+          <p class="text-secondary mt-3">Then render into an existing element:</p>
+          <pre><code>import render from "json-renderers-build-simple";
+
+render({
+  type: "selectOptionsOnly",
+  raka: ["Apple", "Orange", "Mango"],
+  targetHtmlId: "fruitSelect"
+});</code></pre>
+          <p class="text-secondary mb-0">For the browser bundle, import <code>./dist/v2/min.js</code> from this documentation directory.</p>
+        </div>
+      </section>
+
+      <section class="col-md-6">
+        <div class="panel p-4 h-100">
+          <div class="eyebrow text-primary mb-2">API</div>
+          <h2 class="h4 fw-bold">render(config)</h2>
+          <dl class="row mb-0">
+            <dt class="col-sm-4">type</dt><dd class="col-sm-8"><code>selectOptionsOnly</code></dd>
+            <dt class="col-sm-4">raka</dt><dd class="col-sm-8">Array of option values.</dd>
+            <dt class="col-sm-4">targetHtmlId</dt><dd class="col-sm-8">ID of the existing target element.</dd>
+            <dt class="col-sm-4">appendPosition</dt><dd class="col-sm-8">Optional; defaults to <code>replace</code>.</dd>
+            <dt class="col-sm-4">classToApply</dt><dd class="col-sm-8">Optional class string passed to the DOM layer.</dd>
+            <dt class="col-sm-4">showLog</dt><dd class="col-sm-8">Optional diagnostic logging flag.</dd>
+          </dl>
+        </div>
+      </section>
+
+      <section class="col-md-6">
+        <div class="panel p-4 h-100">
+          <div class="eyebrow text-primary mb-2">Generated structure</div>
+          <h2 class="h4 fw-bold">Input → options</h2>
+          <pre class="mb-0"><code>["Apple", "Orange", "Mango"]
+
+// Conceptual result:
+&lt;option value="Apple"&gt;Apple&lt;/option&gt;
+&lt;option value="Orange"&gt;Orange&lt;/option&gt;
+&lt;option value="Mango"&gt;Mango&lt;/option&gt;</code></pre>
+        </div>
+      </section>
+    </div>
+
+    <footer class="text-center text-secondary small py-5">
+      json-renderers-build-simple · KeshavSoft · MIT License
+    </footer>
+  </main>
+
+  <script type="module">
+    import render from "./dist/v2/min.js";
+
+    const values = ["itemName", "baseUnit", "batches"];
+    const status = document.getElementById("demoStatus");
+
+    try {
+      render({
+        type: "selectOptionsOnly",
+        raka: values,
+        targetHtmlId: "itemSelect"
+      });
+      status.textContent = `Rendered ${values.length} options successfully.`;
+    } catch (error) {
+      console.error("json-renderers-build-simple demo failed:", error);
+      status.textContent = `Demo error: ${error.message}`;
+    }
+  </script>
+</body>
+</html>
