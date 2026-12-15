@@ -1,5 +1,6 @@
 import runInstructions from "json-renderers-run-instructions";
 import appendToDom from "@keshavsoft/json-to-dom";
+import registerGlobal from "./register/index.js";
 
 const render = ({
     mainKey,
@@ -23,3 +24,5 @@ const render = ({
 };
 
 export default render;
+
+registerGlobal(render);
