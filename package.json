@@ -38,8 +38,7 @@
   "license": "MIT",
   "dependencies": {
     "@keshavsoft/json-to-dom": "^43.1.1",
-    "declarative-spec": "^1.8.1",
-    "json-renderers-run-instructions": "^1.24.1",
-    "json-transformer-funcs-one-dimension": "^1.11.1"
+    "declarative-spec": "^1.9.1",
+    "json-renderers-run-instructions": "^1.24.1"
   }
 }
