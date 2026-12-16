@@ -7780,28 +7780,25 @@ var yr = ({ jsonSpec: e, targetHtmlId: t, appendPosition: n, showLog: r }) => vr
 	showLog: r
 });
 er(yr);
-// src/v3/register/meta.js
+// src/v4/register/meta.js
 var br = {
-	version: "1.3.1",
+	version: "1.4.1",
 	name: "json-renderers-build-simple"
 }, xr = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.jsonRenderers ??= {}, globalThis.ks.jsonRenderers.build ??= {}, globalThis.ks.jsonRenderers.build.simple = {
 		meta: br,
 		render: e
 	});
-}, Sr = ({ mainKey: e, subKey: t, data: n, columns: r, targetHtmlId: i, appendPosition: a, showLog: o }) => {
+}, Sr = ({ mainKey: e, subKey: t, raka: n, targetHtmlId: r, appendPosition: i, showLog: a }) => {
 	yr({
 		jsonSpec: Qn({
 			instructionMainKey: e,
 			instructionSubKey: t,
-			data: {
-				columns: r,
-				data: n
-			}
+			data: n
 		}),
-		targetHtmlId: i,
-		appendPosition: a,
-		showLog: o
+		targetHtmlId: r,
+		appendPosition: i,
+		showLog: a
 	});
 };
 xr(Sr);
