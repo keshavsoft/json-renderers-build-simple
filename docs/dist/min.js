@@ -2074,7 +2074,7 @@ var i = {
 	});
 }, s = i;
 o(i);
-// node_modules/declarative-instructions-single/src/v6/index.js
+// node_modules/declarative-instructions-single/src/v7/index.js
 var c = {
 	"options-search": {
 		narration: "Insert the search toolbar frame before the table when a search feature is enabled.",
@@ -2300,6 +2300,14 @@ var c = {
 		destinationPath: { jsonPath: "$.base..*[?@.attributes['data-role'] == 'header-nav-list'].children" },
 		sourcePath: "$.data.items",
 		templateKey: "buildHeaderNavItemTemplate",
+		func: "fromCollection"
+	},
+	buildHeaderNavItemsResponsive: {
+		type: "single",
+		narration: "Build header navigation list items",
+		destinationPath: { jsonPath: "$.base..*[?@.attributes['data-role'] == 'header-nav-list'].children" },
+		sourcePath: "$.data.items",
+		templateKey: "buildHeaderNavItemTemplateResponsive",
 		func: "fromCollection"
 	}
 }, l = (e, t, n = {}) => {
@@ -4508,6 +4516,7 @@ var c = {
 		children: [{
 			tagName: "a",
 			attributes: {
+				id: "${id}",
 				href: "${href}",
 				class: "nav-link text-white text-center"
 			},
@@ -4526,6 +4535,7 @@ var c = {
 		children: [{
 			tagName: "a",
 			attributes: {
+				id: "${id}",
 				href: "${href}",
 				class: "nav-link text-white d-flex flex-row-reverse justify-content-between align-items-center flex-lg-column text-lg-center"
 			},
@@ -4540,7 +4550,7 @@ var c = {
 	}
 }, ee = {
 	name: "declarative-spec",
-	version: "1.9.1"
+	version: "1.10.1"
 }, h = (e) => {
 	typeof globalThis < "u" && (globalThis.ks ??= {}, globalThis.ks.declarative ??= {}, globalThis.ks.declarative.spec = {
 		meta: ee,
