@@ -1,6 +1,6 @@
 {
   "name": "json-renderers-build-simple",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "description": "Headless component specification builder for json-renderers, compiling UI skeletons and data into JSON-to-DOM specs using json-to-spec",
   "type": "module",
   "main": "src/index.js",
@@ -38,7 +38,7 @@
   "license": "MIT",
   "dependencies": {
     "@keshavsoft/json-to-dom": "^43.1.1",
-    "declarative-spec": "^1.10.1",
-    "json-renderers-run-instructions": "^1.24.2"
+    "declarative-spec": "^1.11.2",
+    "json-renderers-run-instructions": "^1.24.3"
   }
 }
