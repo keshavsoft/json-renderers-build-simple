@@ -1,8 +1,8 @@
 import items from "./data/items.json" with { type: "json" };
 
 window.ks.jsonRenderers.build.simple.render({
-    mainKey: "form",
-    subKey: "simple",
+    mainKey: "menu",
+    subKey: "bs5",
     raka: { items },
     targetHtmlId: "form-container",
     appendPosition: "replace",
