@@ -1,0 +1,79 @@
+{
+  "table": {
+    "columns": [
+      { "columnName": "patientName", "width": "50%" },
+      { "columnName": "mobile", "width": "50%" }
+    ],
+    "data": [
+      { "patientName": "keshav", "mobile": "9848163021" },
+      { "patientName": "sri", "mobile": "8341177771" },
+      { "patientName": "subba rao", "mobile": "9849166672" }
+    ]
+  },
+  "form": {
+    "columns": [
+      { "columnName": "patientName" },
+      { "columnName": "mobile" },
+      { "columnName": "city" }
+    ],
+    "data": []
+  },
+  "select": {
+    "columns": [{ "columnName": "fruit" }],
+    "data": [
+      { "fruit": "Apple" },
+      { "fruit": "Orange" },
+      { "fruit": "Mango" }
+    ],
+    "optionsOnlyData": ["Apple", "Orange", "Mango"]
+  },
+  "dataList": {
+    "columns": [{ "columnName": "city" }],
+    "data": [
+      { "city": "Hyderabad" },
+      { "city": "Chennai" },
+      { "city": "Bengaluru" },
+      { "city": "Mumbai" }
+    ]
+  },
+  "searchInput": {
+    "columns": [],
+    "data": {
+      "label": "Search",
+      "id": "q",
+      "placeholder": "Type to filter..."
+    }
+  },
+  "accordion": {
+    "columns": [],
+    "data": [
+      { "id": "q1", "title": "What is Playground V3?", "content": "Edit Columns and Data in Monaco, save to localStorage, and render live in Poca." },
+      { "id": "q2", "title": "Where does Poca read JSON from?", "content": "Directly from browser localStorage keys saved by Raka." }
+    ]
+  },
+  "card": {
+    "columns": [],
+    "data": {
+      "headerTitle": "Summary",
+      "title": "Declarative Card",
+      "text": "Rendered in Poca from JSON edited inside Monaco and stored in localStorage.",
+      "footerText": "Playground V3"
+    }
+  },
+  "list": {
+    "columns": [],
+    "data": [
+      { "text": "Tables", "badge": "7" },
+      { "text": "Cards", "badge": "4" },
+      { "text": "Menus", "badge": "4" }
+    ]
+  },
+  "menu": {
+    "columns": [],
+    "data": [
+      { "id": "nav-home", "label": "Home", "text": "Home", "title": "Tables", "description": "Display rows.", "actionText": "Open", "href": "#home", "class": "bi bi-house fs-4 d-block mx-auto mb-1" },
+      { "id": "nav-items", "label": "Items", "text": "Items", "title": "Forms", "description": "Entry UIs.", "actionText": "Open", "href": "#items", "class": "bi bi-table fs-4 d-block mx-auto mb-1" },
+      { "id": "nav-reports", "label": "Reports", "text": "Reports", "title": "Selects", "description": "Dropdowns.", "actionText": "Open", "href": "#reports", "class": "bi bi-file-bar-graph fs-4 d-block mx-auto mb-1" }
+    ]
+  }
+}

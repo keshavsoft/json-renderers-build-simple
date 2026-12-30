@@ -1,0 +1,22 @@
+[
+  {
+    "targetId": "mainKeySelect",
+    "event": "change",
+    "action": "onMainKeyChange"
+  },
+  {
+    "targetId": "subKeySelect",
+    "event": "change",
+    "action": "onSubKeyChange"
+  },
+  {
+    "targetId": "renderButtonId",
+    "event": "click",
+    "action": "saveAndGoToPoca"
+  },
+  {
+    "targetId": "resetSampleButtonId",
+    "event": "click",
+    "action": "resetCurrentSample"
+  }
+]
