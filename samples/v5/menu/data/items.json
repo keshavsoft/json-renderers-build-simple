@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Item Name",
+    "class": "bi bi-table fs-4 d-block mx-auto mb-1"
+  },
+  {
+    "label": "Category",
+    "class": "bi bi-file-bar-graph fs-4 d-block mx-auto mb-1"
+  },
+  {
+    "columnName": "baseUnit",
+    "label": "Base Unit",
+    "type": "text",
+    "width": "120px",
+    "placeholder": "e.g. kgs, pcs, boxes"
+  }
+]
